@@ -1,0 +1,44 @@
+.wrapper {
+  padding: 28px 24px 60px;
+}
+.heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0f1115;
+  letter-spacing: 0.2px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 18px;
+}
+
+// Mối Item chiếm toàn bộ chiểu ngang
+//  Số cộc hiển thị là 1
+.grid > * {
+  grid-column: span 12;
+}
+
+// Mối Item chiếm 6 cột
+//  Số cột hiển thị là 2
+@media (min-width: 540px) {
+  .grid > * {
+    grid-column: span 6;
+  }
+}
+
+// Mối Item chiếm 4 cột
+//  Số cột hiển thị là 3
+@media (min-width: 840px) {
+  .grid > * {
+    grid-column: span 4;
+  }
+}
+
+// Mối Item chiếm 3 cột
+//  Số cột hiển thị là 4
+@media (min-width: 1120px) {
+  .grid > * {
+    grid-column: span 3;
+  }
+}
